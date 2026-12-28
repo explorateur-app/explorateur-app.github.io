@@ -47,6 +47,10 @@ h1 sup { font-size: 0.45em; line-height: 0; }
 .bouton:hover { background: #ffe07a; }
 .bouton:active { background: #f5c21e; }
 
+.bouton.store { color: #fff; background: transparent; box-shadow: inset 0 0 0 2px #ffffff80; }
+.bouton.store:hover { background: #ffffff1f; }
+.une-texte .choix { font-size: 0.95rem; line-height: 1.5; color: #d6d3ff; margin-top: 18px; }
+
 .course { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
 .piste p { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 12px; margin-bottom: 10px; font-size: 1rem; }
 .piste b { font-weight: 600; }
