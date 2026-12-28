@@ -121,3 +121,11 @@ footer a { margin-right: 18px; }
   .course { grid-template-columns: 1fr; gap: 18px; }
   .piste canvas { aspect-ratio: 40 / 25; }
 }
+
+/* Page de confidentialité */
+.texte { padding-bottom: 80px; }
+.texte h1 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); }
+.texte h2 { font-size: 1.5rem; margin-top: 44px; }
+.texte p { max-width: 66ch; }
+.texte h2 + p { margin-top: 10px; color: var(--doux); }
+.texte kbd { white-space: normal; overflow-wrap: anywhere; }
